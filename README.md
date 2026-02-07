@@ -77,6 +77,4 @@ A higher R² score indicates better prediction performance.
 - Platform:
   - Jupyter Notebook
 
----
 
-## 📂 Project Structure
